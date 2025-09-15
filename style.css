@@ -1,0 +1,157 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fce4ec; /* Soft pink background */
+    margin: 0;
+    text-align: center;
+    color: #4b0082; /* Dark purple text */
+}
+#envelope-card {
+    text-align: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.card img {
+    max-width: 50%;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #8a2be2; /* Brighter purple */
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.8em;
+    color: #4b0082;
+}
+
+h3 {
+    font-size: 1.5em;
+    color: #d81b60; /* Dark pink */
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: white;
+    background-color: #ff69b4; /* Hot pink */
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #ff1493; /* Deeper pink */
+    transform: translateY(-2px);
+}
+
+.options button {
+    background-color: #8a2be2;
+}
+
+.options button:hover {
+    background-color: #6a0dad;
+}
+
+.hidden {
+    display: none;
+}
+
+.message-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.message-header img {
+    cursor: pointer;
+    width: 24px;
+    height: 24px;
+    margin: 0;
+}
+.message-content {
+    background-image: url('pink\ background.jpg');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    width: 90%; 
+    max-width: 300px; 
+   /* height: 300px; 
+    min-height: 300px; */
+
+    padding: 50px 40px 60px; 
+    box-sizing: border-box;
+
+    text-align: left;
+    white-space: pre-wrap;
+    font-family: 'Caveat', cursive;
+    font-size: 1.3em;
+    color: #4b0082;
+
+    display: inline-block; /* supaya kotak ikut content */
+}
+
+
+
+.signature {
+    text-align: right;
+    margin-top: 20px;
+    font-style: italic;
+    color: #4b0082;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsiveness for mobile devices */
+@media (max-width: 600px) {
+    .card {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2em;
+    }
+
+    p {
+        font-size: 1.1em;
+    }
+
+    button {
+        font-size: 1em;
+        padding: 10px 20px;
+    }
+}
